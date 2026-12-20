@@ -1,0 +1,53 @@
+:root{--cream:#f8f5ed;--paper:#fffdf8;--ink:#37372e;--muted:#777568;--green:#687c43;--line:#e9e3d6;--gold:#c99b42}
+[hidden]{display:none!important}
+.order-dialog{width:min(480px,calc(100% - 24px));max-height:calc(100dvh - 24px);overflow:auto;margin:auto;border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--paper);color:var(--ink);box-shadow:0 12px 40px #37372e26}
+.order-dialog::backdrop{background:#37372e75}
+.order-dialog-head,.order-record-head,.order-admin-bar,.order-toolbar,.order-record-total,.order-items li{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.order-dialog h2,.order-admin h1,.order-admin h2{color:#586d37;margin:0}
+.order-dialog h2{font-size:1.35rem}
+.order-link{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:#586d37;min-height:36px;padding:6px 12px;font:inherit;font-size:.85rem;font-weight:700;text-decoration:none;cursor:pointer}
+.menu-orders-link{margin-top:12px}
+.order-link:hover:not(:disabled){background:#f5f1e7}
+.order-link:disabled,.order-action:disabled{opacity:.45;cursor:not-allowed}
+.order-dialog :focus-visible,.order-admin :focus-visible,.menu-orders-link:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.order-form{display:grid;gap:8px;margin-top:12px}
+.order-form label,.order-status-form label{font-size:.86rem;font-weight:700}
+.order-form input,.order-status-form select{width:100%;border:1px solid #d1c9b9;background:var(--paper);border-radius:10px;padding:10px;color:var(--ink);font:inherit}
+.order-form input+label{margin-top:4px}
+.order-dialog .order,.order-action{display:block;width:100%;border:0;border-radius:12px;background:var(--green);color:white;font:inherit;font-weight:700;text-align:center;text-decoration:none;padding:12px 15px;cursor:pointer}
+.order-form .order,.order-form .order-action{margin-top:4px}
+.order-intro,.order-help,.order-kicker,.order-notice{margin:0;font-size:.87rem;color:#69675b;line-height:1.5}
+.order-help{font-size:.8rem}
+.order-kicker{color:#586d37;font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.order-notice{margin-top:12px;padding:9px 11px;border-radius:9px;background:#f5f1e7;color:var(--ink)}
+.order-notice.is-error{background:#f9efe8;color:#863e26}
+.order-saved,.order-record{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:14px}
+.order-saved h3,.order-record h3{margin:0;overflow-wrap:anywhere;font-size:1rem;color:#586d37}
+.order-saved h3{margin:4px 0 8px;font-size:1.18rem}
+.order-saved .order{margin:12px 0 8px}
+.order-badge{border-radius:999px;background:#f2e8d3;color:#6c5119;padding:4px 8px;font-size:.73rem;font-weight:750;white-space:nowrap}
+.status-confirmed,.status-preparing,.status-ready,.status-completed{background:#e9eddc;color:#44562a}
+.status-cancelled{background:#f6e5db;color:#863e26}
+.order-items{list-style:none;padding:0;margin:10px 0;display:grid;gap:6px;font-size:.86rem}
+.order-items li span:last-child{white-space:nowrap}
+.order-record-total{border-top:1px solid var(--line);padding-top:9px;color:#586d37}
+.order-admin{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Khmer",sans-serif}
+.order-admin *{box-sizing:border-box}
+.order-admin-main{max-width:960px;margin:auto;padding:26px 16px 46px}
+.order-admin-bar{align-items:flex-start;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:16px}
+.order-admin-bar h1{font-size:clamp(1.5rem,5vw,2.1rem)}
+.order-admin-panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px}
+.order-login{max-width:430px;margin:22px auto 0}
+.order-login h2{font-size:1.25rem}
+.order-login-options{margin-top:10px}
+.order-toolbar{flex-wrap:wrap;justify-content:flex-start}
+.order-toolbar h2{margin-right:auto;font-size:1.15rem}
+.order-admin-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.order-admin-list .order-record{margin:0;display:flex;flex-direction:column;align-items:stretch}
+.order-admin-list .order-record-total{margin-top:auto}
+.order-admin-phone{margin-top:8px;overflow-wrap:anywhere}
+.order-status-form{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:7px 8px;margin-top:10px}
+.order-status-form label{grid-column:1/-1}
+.order-pagination{margin-top:12px}
+@media(max-width:650px){.order-admin-list{grid-template-columns:1fr}}
+@media(max-width:350px){.order-record-head{align-items:flex-start;flex-direction:column;gap:4px}.order-status-form{grid-template-columns:1fr}}

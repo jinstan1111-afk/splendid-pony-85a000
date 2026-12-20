@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f8f5ed">
+  <title>Order Dashboard | Madam Kart Crafts</title>
+  <link rel="stylesheet" href="/orders.css">
+</head>
+<body class="order-admin">
+  <main class="order-admin-main">
+    <header class="order-admin-bar">
+      <div>
+        <p class="order-kicker">Madam Kart Crafts</p>
+        <h1>Order Dashboard</h1>
+      </div>
+      <a class="order-link" href="/">Back to menu</a>
+    </header>
+    <p class="order-notice" id="admin-notice" role="status" aria-live="polite">Checking your session…</p>
+    <section class="order-admin-panel order-login" id="account-panel" hidden>
+      <h2 id="account-title">Shop owner sign-in</h2>
+      <form class="order-form" id="account-form" method="post">
+        <label for="account-email">Email address</label>
+        <input id="account-email" type="email" autocomplete="username" maxlength="254" required>
+        <label for="account-password">Password</label>
+        <input id="account-password" type="password" autocomplete="current-password" maxlength="256" required>
+        <button class="order-action" id="account-submit" type="submit">Sign in</button>
+      </form>
+      <button class="order-link order-login-options" id="account-switch" type="button">Forgot password?</button>
+    </section>
+    <section class="order-admin-panel" id="orders-panel" aria-labelledby="orders-title" hidden>
+      <div class="order-toolbar">
+        <h2 id="orders-title">Orders</h2>
+        <button class="order-link" id="refresh-orders" type="button">Refresh</button>
+        <button class="order-link" id="sign-out" type="button">Sign out</button>
+      </div>
+      <p class="order-notice" id="orders-notice" role="status" aria-live="polite" hidden></p>
+      <div class="order-admin-list" id="orders-list"></div>
+      <div class="order-toolbar order-pagination" id="orders-pages" hidden>
+        <button class="order-link" id="newer-orders" type="button">Newer orders</button>
+        <button class="order-link" id="older-orders" type="button">Older orders</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/admin/admin.js"></script>
+</body>
+</html>
